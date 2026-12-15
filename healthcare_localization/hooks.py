@@ -9,6 +9,10 @@ app_color = "grey"
 app_email = "aryrosa.fuentes@MENTUM.group"
 app_license = "MIT"
 
+
+# Apps that must be installed before this app can be installed
+required_apps = ["erpnext"]
+
 # Includes in <head>
 # ------------------
 
