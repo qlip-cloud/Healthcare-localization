@@ -11,7 +11,7 @@ app_license = "MIT"
 
 
 # Apps that must be installed before this app can be installed
-required_apps = ["erpnext"]
+required_apps = ["erpnext", "electronic_invoicing_colombia"]
 
 # Includes in <head>
 # ------------------
